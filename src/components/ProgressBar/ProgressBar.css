@@ -1,0 +1,87 @@
+.progress-item {
+  margin-bottom: 20px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #a0a0b0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.progress-values {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e0e0e0;
+  transition: color 0.3s ease;
+}
+
+.progress-values.over-limit {
+  color: #ff4757;
+}
+
+.progress-bar-container {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+  position: relative;
+}
+
+.progress-bar-fill.protein {
+  background: linear-gradient(90deg, #f093fb, #f5576c);
+}
+
+.progress-bar-fill.fat {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+}
+
+.progress-bar-fill.carb {
+  background: linear-gradient(90deg, #43e97b, #38f9d7);
+}
+
+.progress-bar-fill.calories {
+  background: linear-gradient(90deg, #fa709a, #fee140);
+}
+
+.progress-bar-fill.over-limit-bar {
+  background: linear-gradient(90deg, #ff4757, #ff6b81);
+}
+
+.progress-bar-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 5px,
+    rgba(255, 71, 87, 0.3) 5px,
+    rgba(255, 71, 87, 0.3) 10px
+  );
+}
+
+.over-limit-warning {
+  font-size: 11px;
+  color: #ff4757;
+  margin-top: 4px;
+  font-weight: 500;
+}
